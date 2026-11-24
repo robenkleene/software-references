@@ -2,6 +2,11 @@
 
 - `⇧⌘L`: Loop
 
+## Transport
+
+- `←` / `→`: Forward / back by one frame
+- `⌥←` / `⌥→`: Go to beginning / end of clip
+
 ## Save Frame
 
 1. Copy with `⌘C`
