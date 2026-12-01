@@ -2,6 +2,10 @@
 
 - `.`: Favorite photo
 
+## Still Frame
+
+- `Image > Save Video Frame as Photo`
+
 ## Video
 
 - `⌥␣`: Play / pause
